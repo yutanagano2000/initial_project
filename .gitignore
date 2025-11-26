@@ -1,0 +1,6 @@
+# Cursor設定ファイル
+.cursorrules
+
+# Java
+*.class
+*.json
